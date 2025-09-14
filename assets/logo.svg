@@ -1,0 +1,7 @@
+<!-- assets/logo.svg -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <rect width="120" height="120" rx="20" fill="#071233"/>
+  <g transform="translate(14,14)" fill="#D4AF37">
+    <path d="M46 6 L56 34 L92 38 L64 58 L74 92 L46 72 L18 92 L28 58 L0 38 L36 34z"/>
+  </g>
+</svg>
